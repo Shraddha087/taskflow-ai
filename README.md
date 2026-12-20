@@ -2,9 +2,6 @@
 
 A full-stack task and productivity manager with AI assistance. Users register, manage tasks with priority, status, deadlines and categories, track progress on a statistics panel, and use AI to write task descriptions or split a large task into actionable steps.
 
-- **Live demo:** _add your deployed URL here_
-- **Screenshots / recording:** see `docs/screenshots/` _(add yours)_
-- **SyncSaS Technologies on GitHub:** _<paste the SyncSaS Technologies GitHub organization link here>_
 
 ## Features
 
@@ -130,4 +127,4 @@ client/src
 
 _I confirm that this project was implemented by me, that I understand the code I am submitting, and that AI tools were used only as disclosed above._
 
-Name: _your name_  Date: _date_
+Name: Shraddha Chavan  Date: 20-12-2026
